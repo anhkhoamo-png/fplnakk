@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hayaweeb's boys — FPL Team Showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/chelsea.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row between">
+      <h1 class="brand">⚽ Hayaweeb's boys</h1>
+      <button id="themeToggle" class="button small">🌓 Theme</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="pitch-section">
+      <h2>Gameweek <span id="gwNum"></span></h2>
+      <div class="pitch">
+        <div class="row-pos gk" id="pos-gk"></div>
+        <div class="row-pos def" id="pos-def"></div>
+        <div class="row-pos mid" id="pos-mid"></div>
+        <div class="row-pos fwd" id="pos-fwd"></div>
+      </div>
+      <h3>Bench</h3>
+      <div class="bench" id="bench"></div>
+    </section>
+
+    <section class="section">
+      <h2>Live Points</h2>
+      <div id="livePoints" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row between">
+      <small>© <span id="year"></span> Hayaweeb's boys • Chelsea themed</small>
+      <small><a href="https://fantasy.premierleague.com/">Data: FPL public API</a></small>
+    </div>
+  </footer>
+
+  <script>const DEFAULT_ENTRY_ID="4356800";</script>
+  <script src="script.js"></script>
+</body>
+</html>
